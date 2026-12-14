@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2880">
+<style>text{font-family:Helvetica,Arial,sans-serif;font-weight:700;fill:#141414}.r{font-weight:400}.w{fill:#f4f1ea}.o{fill:#ff4d00}.h{font-size:56px}.s{font-size:27px}.c{font-size:28px}.k{font-size:20px;letter-spacing:4px}</style>
+<g transform="translate(0 0)"><rect width="1200" height="560" rx="18" fill="#f4f1ea"/><text x="70" y="64" class="k o">THE COVER</text><text x="1060" y="64" class="k r">01/05</text><path d="M70 84H1130" stroke="#141414" stroke-width="2"/>
+<text x="70" y="285" font-size="170">CSHR, INC.</text>
+<text x="72" y="360" class="r" font-size="36">A pitch deck disguised as a GitHub profile.</text>
+<text x="72" y="470" class="k o">STAGE: STUDENT  •  SECTOR: AI × BUSINESS</text>
+</g>
+<g transform="translate(0 580)"><rect width="1200" height="560" rx="18" fill="#f4f1ea"/><text x="70" y="64" class="k o">THE PRODUCT</text><text x="1060" y="64" class="k r">02/05</text><path d="M70 84H1130" stroke="#141414" stroke-width="2"/>
+<text x="70" y="170" class="h">One person. Two languages.</text>
+<rect x="70" y="215" width="520" height="295" rx="16" fill="#141414"/>
+<text x="106" y="272" class="k w">TECH</text>
+<text x="106" y="330" class="s r w">B.Tech CSE (AI/ML), Woxsen</text>
+<text x="106" y="378" class="s r w">Agentic AI</text>
+<text x="106" y="426" class="s r w">TypeScript · Next.js</text>
+<text x="106" y="474" class="s r w">Learning SQL · Power BI · Tableau</text>
+<rect x="610" y="215" width="520" height="295" rx="16" fill="#ff4d00"/>
+<text x="646" y="272" class="k">BUSINESS</text>
+<text x="646" y="330" class="s r">Co-founder, two ventures</text>
+<text x="646" y="378" class="s r">Dean Fellow, Leadership Cell</text>
+<text x="646" y="426" class="s r">L&amp;D Ambassador</text>
+<text x="646" y="474" class="s r">Event organizer</text>
+</g>
+<g transform="translate(0 1160)"><rect width="1200" height="560" rx="18" fill="#f4f1ea"/><text x="70" y="64" class="k o">PRODUCT LINE</text><text x="1060" y="64" class="k r">03/05</text><path d="M70 84H1130" stroke="#141414" stroke-width="2"/>
+<text x="70" y="170" class="h">What is on the shelf</text>
+<rect x="70" y="210" width="1060" height="64" rx="12" fill="#fff"/>
+<text x="94" y="252" class="c">Shopping Matrix</text>
+<text x="400" y="252" class="c r">AI-driven retail intelligence</text>
+<text x="900" y="250" class="k o">CO-FOUNDED</text>
+<rect x="70" y="286" width="1060" height="64" rx="12" fill="#fff"/>
+<text x="94" y="328" class="c">RainC</text>
+<text x="400" y="328" class="c r">Education technology</text>
+<text x="900" y="326" class="k o">CO-FOUNDED</text>
+<rect x="70" y="362" width="1060" height="64" rx="12" fill="#fff"/>
+<text x="94" y="404" class="c">HumAInity</text>
+<text x="400" y="404" class="c r">Health-aware work scheduling</text>
+<text x="900" y="402" class="k o">IN PROGRESS</text>
+<rect x="70" y="438" width="1060" height="64" rx="12" fill="#fff"/>
+<text x="94" y="480" class="c">AI-MindMatch</text>
+<text x="400" y="480" class="c r">Built in TypeScript</text>
+<text x="900" y="478" class="k o">PROJECT</text>
+</g>
+<g transform="translate(0 1740)"><rect width="1200" height="560" rx="18" fill="#141414"/><text x="70" y="64" class="k o">THE NUMBERS</text><text x="1060" y="64" class="k r w">04/05</text><path d="M70 84H1130" stroke="#f4f1ea" stroke-width="2"/>
+<text x="70" y="170" class="h w">Traction so far</text>
+<text x="70" y="360" class="o" font-size="170">2</text>
+<text x="70" y="420" class="c w">ventures</text>
+<text x="70" y="458" class="c r w">co-founded</text>
+<text x="340" y="360" class="o" font-size="170">1</text>
+<text x="340" y="420" class="c w">design patent,</text>
+<text x="340" y="458" class="c r w">co-inventor</text>
+<text x="610" y="360" class="o" font-size="170">1</text>
+<text x="610" y="420" class="c w">AI internship</text>
+<text x="610" y="458" class="c r w">at Nebulytix</text>
+<text x="880" y="360" class="o" font-size="170">3</text>
+<text x="880" y="420" class="c w">campus</text>
+<text x="880" y="458" class="c r w">leadership roles</text>
+</g>
+<g transform="translate(0 2320)"><rect width="1200" height="560" rx="18" fill="#ff4d00"/><text x="70" y="64" class="k">THE ASK</text><text x="1060" y="64" class="k r">05/05</text><path d="M70 84H1130" stroke="#141414" stroke-width="2"/>
+<text x="70" y="240" font-size="72">Got a business problem</text>
+<text x="70" y="325" font-size="72">worth solving with AI?</text>
+<text x="70" y="420" class="w" font-size="72">Let's build it.</text>
+<text x="70" y="510" class="c r">reddyharshith20@gmail.com</text>
+</g></svg>
